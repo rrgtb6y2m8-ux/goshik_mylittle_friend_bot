@@ -1,0 +1,1 @@
+# goshik_mylittle_friend_bot
